@@ -305,3 +305,15 @@ INSERT INTO commande (numero_commande, date_commande, prix, titre_commande, refe
 (200, '2022-07-19', 50.00, 'Fer à repasser', 50, 4);
 
 ```
+
+
+<img width="763" alt="image" src="https://github.com/user-attachments/assets/67974ffe-b812-4962-a2f7-6ecc0f4af4d9" />
+
+
+<img width="1319" alt="image" src="https://github.com/user-attachments/assets/c95d5280-635f-4e22-9ee2-99c90183a9c3" />
+
+
+<img width="1370" alt="image" src="https://github.com/user-attachments/assets/98076173-69be-41d8-80c5-a59312796170" />
+
+
+
