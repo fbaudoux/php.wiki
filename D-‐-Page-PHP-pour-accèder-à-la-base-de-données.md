@@ -83,3 +83,20 @@ $conn->close();
 <img width="1178" alt="image" src="https://github.com/user-attachments/assets/007a86e3-55e4-4bf0-95f6-234abae894b8" />
 
 
+Nous allons regarder ensemble ligne par ligne cette page, mais avant ça, nous pouvons jeter un oeil sur ce qu'elle affiche.
+Pour cela , il faut ouvrir un onglet de navigateur à l'adresse  : 
+
+* http://localhost/clients.php
+
+Ceux qui utilisent depuis le début un répertoire "isme" à l'intérieur du répertoire "htdocs" , l'adresse est : 
+
+* http://localhost/isme/clients.php
+
+<img width="652" alt="image" src="https://github.com/user-attachments/assets/8c06a3bf-9372-49d9-a5c7-3173e0245ec7" />
+
+
+
+
+
+
+
