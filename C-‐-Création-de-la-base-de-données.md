@@ -8,9 +8,24 @@ La page suivante s'affiche :
 
 <img width="1720" alt="image" src="https://github.com/user-attachments/assets/21168990-9028-4693-aa31-136daae2c889" />
 
+Sur la partie gauche de l'ecran, il y a une arborescence 
+
+<img width="265" alt="image" src="https://github.com/user-attachments/assets/46ac9c2b-4cf2-4f72-b98f-08e7c7d930e9" />
+
+Cliquer sur le bouton "New"
+
+Cela va nous permettre de créer un nouvelle base de données. Il nous est demandé de saisir un nom à cette base. Nous allons l'appeler isme.  
+Entrer le nom isme et cliquer sur Create.
+
 <img width="1332" alt="image" src="https://github.com/user-attachments/assets/10505946-9d39-4544-8e61-56907152fe37" />
 
+Nous arrivons sur une page qui nous indique qu'il n'y a pas de tables dans notre base de données. C'est normal puisqu'on vient juste de la créer.  
+Pour y remédier, nous allons sélectionner l'onglet SQL.
+
 <img width="1340" alt="image" src="https://github.com/user-attachments/assets/a11cba1f-ad2c-4883-a030-271eb8fdaf17" />
+
+
+Nous arrivons sur une page blanche et nous allons faire comme pour le TP sur le langage SQL, copier coller le script qui se trouve juste après cette prise d'écran.
 
 <img width="1315" alt="image" src="https://github.com/user-attachments/assets/197074a5-6b62-4c85-a896-23dc6c2269e1" />
 
@@ -306,14 +321,21 @@ INSERT INTO commande (numero_commande, date_commande, prix, titre_commande, refe
 
 ```
 
+Pour exécuter ce script, il faut appuyer sur le bouton "Go" qui se situe tout en bas de la page ( cf prise d'ecran ci joint ) 
 
 <img width="763" alt="image" src="https://github.com/user-attachments/assets/67974ffe-b812-4962-a2f7-6ecc0f4af4d9" />
+
+Un grand nombre d'ordres SQL pour créer les tables et les remplir sont alors exécutés. Ils doivent tous être en vert et on ne va pas tous les vérifier un par un. Nous allons sélectionner l'onglet structure.
 
 
 <img width="1319" alt="image" src="https://github.com/user-attachments/assets/c95d5280-635f-4e22-9ee2-99c90183a9c3" />
 
+On constate que notre base dispose désormais de 3 tables que l'on connait bien :  
+* campagne
+* client
+* commande
 
 <img width="1370" alt="image" src="https://github.com/user-attachments/assets/98076173-69be-41d8-80c5-a59312796170" />
 
-
+Nous sommes prêts pour la suite.
 
